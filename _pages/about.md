@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD student at the [Cancer Science Institute of Singapore](https://csi.nus.edu.sg/) (CSI Singapore), National University of Singapore (NUS), under the supervision of [Dr. Anand Jeyasekharan](https://csi.nus.edu.sg/researcher/anand-jeyasekharan/). I previously studied surgery at the Second Clinical College of Wuhan University.
+I am a PhD student at the [Cancer Science Institute of Singapore](https://csi.nus.edu.sg/) (CSI), National University of Singapore (NUS), under the supervision of [Dr. Anand Jeyasekharan](https://csi.nus.edu.sg/researcher/anand-jeyasekharan/).
 
 ## Research Interests
 
@@ -18,8 +18,6 @@ My goal is to become a physician-scientist who can bring questions from clinical
 ## Beyond Research
 
 I enjoy basketball, table tennis, running, swimming, reading, and exploring new technology.
-
-[Curriculum vitae](<../assets/Lei Shen's CV.pdf>)
 
 ## Contact Me
 
